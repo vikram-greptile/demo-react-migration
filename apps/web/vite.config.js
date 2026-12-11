@@ -5,7 +5,7 @@ export default defineConfig({
   esbuild: { jsx: 'automatic' },
   build: {
     rollupOptions: {
-      input: ['index.html', 'admin.html', 'widget.html'].map((page) =>
+      input: ['index.html', 'admin.html', 'widget.html', 'banner.html'].map((page) =>
         fileURLToPath(new URL(page, import.meta.url)),
       ),
     },
