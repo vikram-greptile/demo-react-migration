@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "id": "no-new-react-dom-render",
+      "rule": "Flag only new calls to the legacy ReactDOM.render API introduced by this PR, including aliases of render imported from react-dom. Use createRoot from react-dom/client for new client entry points. Do not flag unchanged legacy calls or calls this PR removes.",
+      "scope": ["src/**"],
+      "severity": "medium"
+    }
+  ]
+}
